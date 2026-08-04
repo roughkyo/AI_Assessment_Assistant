@@ -1,0 +1,5 @@
+{
+  "name": "Remix AI-Feedbacker(v1.1)",
+  "description": "Gemini API 기반 AI 서술형 평가 보조 서비스",
+  "requestFramePermissions": []
+}
